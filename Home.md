@@ -1,3 +1,3 @@
 The Instruction of oppIncRNA
-[Instruction.docx](https://github.com/HangZhouSheep/opplncRNA/files/8684609/Instruction.docx)
+[Instruction.pdf](https://github.com/HangZhouSheep/opplncRNA/files/8685063/Instruction.pdf)
 
